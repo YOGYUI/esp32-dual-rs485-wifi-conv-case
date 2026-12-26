@@ -1,0 +1,12 @@
+# 보드 설계가 들어 있는 파일 (공개하지 않음)
+/solidcraft/board_ref.step
+/solidcraft/case_with_board.*
+/solidcraft/preview_board.png
+
+# 다시 만들 수 있는 파일
+/out/
+__pycache__/
+
+# SolidCraft 잠금, 백업 파일
+.~*.lock
+*.bak

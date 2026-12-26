@@ -1,0 +1,28 @@
+{
+ "commands": [
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "case.sc",
+    "name": "Case"
+   }
+  },
+  {
+   "command": "file.insert_step",
+   "params": {
+    "path": "board_ref.step",
+    "name": "Board"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Lid"
+    ],
+    "color": "#d0d4da",
+    "opacity": 0.3
+   }
+  }
+ ]
+}

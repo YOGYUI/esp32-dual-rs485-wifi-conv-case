@@ -1,0 +1,5 @@
+*.sc   binary diff=solidcraft
+*.3mf  binary
+*.stl  binary
+*.png  binary
+*.step text eol=lf -diff
